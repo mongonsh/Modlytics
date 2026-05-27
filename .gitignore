@@ -1,0 +1,36 @@
+# Secrets
+.env
+.env.*
+!.env.example
+devvit/.env
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Devvit / build output
+dist/
+**/dist/
+.devvit/
+
+# Local generated artifacts
+outputs/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# TypeScript cache
+*.tsbuildinfo
+
+DEVPOST_SUBMISSION.md
+outputs/

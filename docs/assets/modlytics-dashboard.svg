@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">Modlytics dashboard screenshot</title>
+  <desc id="desc">A screenshot-style view of the Modlytics operations console with risk metrics, workload matrix, risk factors, forecast, intervention plan, and AI advisor.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f7f9fc; }
+      .panel { fill: #ffffff; stroke: #dbe3ef; stroke-width: 1.5; }
+      .soft { fill: #f8fafc; stroke: #e2e8f0; stroke-width: 1; }
+      .ink { fill: #07111f; }
+      .muted { fill: #64748b; }
+      .blue { fill: #2454ff; }
+      .green { fill: #00a76f; }
+      .amber { fill: #f4b000; }
+      .red { fill: #d64545; }
+      .t { font-family: Inter, Aptos, Arial, sans-serif; }
+      .small { font-size: 18px; }
+      .label { font-size: 17px; font-weight: 700; letter-spacing: .2px; text-transform: uppercase; fill: #64748b; }
+      .body { font-size: 22px; fill: #475569; }
+      .h1 { font-size: 44px; font-weight: 800; fill: #07111f; }
+      .h2 { font-size: 27px; font-weight: 800; fill: #07111f; }
+      .num { font-size: 62px; font-weight: 900; fill: #07111f; }
+      .white { fill: #ffffff; }
+    </style>
+  </defs>
+  <rect class="bg" width="1440" height="900"/>
+  <rect x="0" y="0" width="1440" height="86" fill="#ffffff"/>
+  <text class="t h1" x="48" y="56">Modlytics</text>
+  <rect x="1234" y="24" width="150" height="42" rx="7" fill="#2454ff"/>
+  <text class="t small white" x="1264" y="52" font-weight="800">Sample load</text>
+  <rect x="1046" y="24" width="160" height="42" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text class="t small ink" x="1080" y="52" font-weight="800">Refresh live</text>
+  <rect x="878" y="24" width="140" height="42" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text class="t small ink" x="912" y="52" font-weight="800">Ask AI</text>
+  <rect x="710" y="24" width="140" height="42" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text class="t small ink" x="742" y="52" font-weight="800">Configure</text>
+
+  <text class="t h1" x="48" y="146">Operations console</text>
+  <text class="t body" x="48" y="184">r/modlytics_dev - live operating view - aggregate-only advisor</text>
+  <rect x="48" y="216" width="312" height="154" rx="8" fill="#e8fff5" stroke="#00a76f" stroke-width="2"/>
+  <text class="t label" x="76" y="262">Burnout risk</text>
+  <text class="t num" x="76" y="326" fill="#006b4a">82</text>
+  <text class="t body" x="170" y="324">HIGH</text>
+
+  <rect class="panel" x="386" y="216" width="312" height="154" rx="8"/>
+  <text class="t label" x="414" y="262">Backlog</text>
+  <text class="t num" x="414" y="326">37</text>
+  <text class="t body" x="506" y="324">open queue items</text>
+
+  <rect class="panel" x="724" y="216" width="312" height="154" rx="8"/>
+  <text class="t label" x="752" y="262">Queue age</text>
+  <text class="t num" x="752" y="326">94m</text>
+  <text class="t body" x="876" y="324">average item age</text>
+
+  <rect class="panel" x="1062" y="216" width="312" height="154" rx="8"/>
+  <text class="t label" x="1090" y="262">Team size</text>
+  <text class="t num" x="1090" y="326">3</text>
+  <text class="t body" x="1154" y="324">moderators sampled</text>
+
+  <rect class="panel" x="48" y="400" width="830" height="276" rx="8"/>
+  <text class="t h2" x="78" y="448">Team Load Matrix</text>
+  <text class="t body" x="718" y="448" text-anchor="end">24h window</text>
+  <rect class="soft" x="78" y="478" width="770" height="52" rx="4"/>
+  <text class="t label" x="106" y="512">Moderator</text>
+  <text class="t label" x="426" y="512">Total</text>
+  <text class="t label" x="558" y="512">Approvals</text>
+  <text class="t label" x="718" y="512">Reports</text>
+  <line x1="78" y1="548" x2="848" y2="548" stroke="#e2e8f0"/>
+  <text class="t body" x="106" y="582" font-weight="800">LeadModerator</text>
+  <text class="t body" x="426" y="582">133</text>
+  <text class="t body" x="558" y="582">34</text>
+  <text class="t body" x="718" y="582">41</text>
+  <line x1="78" y1="610" x2="848" y2="610" stroke="#e2e8f0"/>
+  <text class="t body" x="106" y="644" font-weight="800">QueueSupport</text>
+  <text class="t body" x="426" y="644">27</text>
+  <text class="t body" x="558" y="644">8</text>
+  <text class="t body" x="718" y="644">9</text>
+
+  <rect class="panel" x="906" y="400" width="468" height="276" rx="8"/>
+  <text class="t h2" x="936" y="448">Risk Factors</text>
+  <text class="t body" x="936" y="498" font-weight="800">Volume pressure</text>
+  <rect x="936" y="516" width="380" height="14" rx="7" fill="#edf2f7"/>
+  <rect x="936" y="516" width="344" height="14" rx="7" fill="#2454ff"/>
+  <text class="t body" x="1320" y="504" text-anchor="end">91</text>
+  <text class="t body" x="936" y="562" font-weight="800">Workload imbalance</text>
+  <rect x="936" y="580" width="380" height="14" rx="7" fill="#edf2f7"/>
+  <rect x="936" y="580" width="270" height="14" rx="7" fill="#2454ff"/>
+  <text class="t body" x="1320" y="568" text-anchor="end">71</text>
+  <text class="t body" x="936" y="626" font-weight="800">Latency pressure</text>
+  <rect x="936" y="644" width="380" height="14" rx="7" fill="#edf2f7"/>
+  <rect x="936" y="644" width="320" height="14" rx="7" fill="#2454ff"/>
+  <text class="t body" x="1320" y="632" text-anchor="end">84</text>
+
+  <rect x="48" y="706" width="642" height="126" rx="8" fill="#eaf3ff" stroke="#9fc0ff" stroke-width="1.5"/>
+  <text class="t label blue" x="78" y="748">Recommendation</text>
+  <text class="t h2" x="78" y="790" fill="#102a72">QueueSupport</text>
+  <text class="t body" x="78" y="818">Suggested owner for the next moderation block.</text>
+
+  <rect x="722" y="706" width="652" height="126" rx="8" fill="#fff8df" stroke="#f4b000" stroke-width="1.5"/>
+  <text class="t label" x="752" y="748" fill="#9a6a00">AI Advisor</text>
+  <text class="t h2" x="752" y="790">Run a focused queue block</text>
+  <text class="t body" x="752" y="818">Risk may drop after rebalancing the next owner.</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">Modlytics AI advisor privacy boundary screenshot</title>
+  <desc id="desc">A screenshot-style privacy boundary diagram showing aggregate signals sent to optional AI advisor and data never sent.</desc>
+  <defs>
+    <style>
+      .t { font-family: Inter, Aptos, Arial, sans-serif; }
+      .bg { fill: #07111f; }
+      .panel { stroke-width: 1.6; rx: 10; }
+      .h1 { font-size: 48px; font-weight: 850; fill: #ffffff; }
+      .h2 { font-size: 28px; font-weight: 850; fill: #ffffff; }
+      .body { font-size: 23px; fill: #cbd5e1; }
+      .small { font-size: 18px; fill: #94a3b8; }
+      .label { font-size: 18px; font-weight: 850; }
+    </style>
+  </defs>
+  <rect class="bg" width="1440" height="900"/>
+  <rect x="76" y="66" width="12" height="12" fill="#f4b000"/>
+  <text class="t label" x="100" y="80" fill="#dbeafe">AI WITH BOUNDARIES</text>
+  <text class="t h1" x="76" y="158">AI advisor uses aggregate-only operational signals.</text>
+  <text class="t body" x="76" y="210">Modlytics defaults to local recommendations. OpenAI mode is optional and sends no raw Reddit content.</text>
+
+  <rect x="90" y="300" width="350" height="320" fill="#0f263a" stroke="#2454ff" class="panel"/>
+  <text class="t h2" x="126" y="350">Sent to advisor</text>
+  <text class="t body" x="126" y="400">
+    <tspan x="126" dy="0">risk score</tspan>
+    <tspan x="126" dy="34">backlog count</tspan>
+    <tspan x="126" dy="34">queue age</tspan>
+    <tspan x="126" dy="34">team size</tspan>
+    <tspan x="126" dy="34">balance score</tspan>
+    <tspan x="126" dy="34">workload concentration</tspan>
+    <tspan x="126" dy="34">community context</tspan>
+  </text>
+
+  <line x1="440" y1="440" x2="560" y2="440" stroke="#2454ff" stroke-width="4"/>
+  <rect x="560" y="344" width="206" height="192" fill="#122033" stroke="#334155" class="panel"/>
+  <text class="t h2" x="663" y="425" text-anchor="middle">Structured</text>
+  <text class="t h2" x="663" y="462" text-anchor="middle">output</text>
+  <line x1="766" y1="440" x2="886" y2="440" stroke="#00a76f" stroke-width="4"/>
+
+  <rect x="886" y="300" width="268" height="320" fill="#103426" stroke="#00a76f" class="panel"/>
+  <text class="t h2" x="922" y="350">Returned</text>
+  <text class="t body" x="922" y="400">
+    <tspan x="922" dy="0">headline</tspan>
+    <tspan x="922" dy="34">summary</tspan>
+    <tspan x="922" dy="34">up to 3 actions</tspan>
+    <tspan x="922" dy="34">rationale</tspan>
+    <tspan x="922" dy="34">expected impact</tspan>
+    <tspan x="922" dy="34">caveat</tspan>
+  </text>
+
+  <rect x="1190" y="300" width="190" height="320" fill="#381719" stroke="#d64545" class="panel"/>
+  <text class="t h2" x="1220" y="350">Never sent</text>
+  <text class="t body" x="1220" y="400">
+    <tspan x="1220" dy="0">post text</tspan>
+    <tspan x="1220" dy="34">comment text</tspan>
+    <tspan x="1220" dy="34">Reddit IDs</tspan>
+    <tspan x="1220" dy="34">messages</tspan>
+    <tspan x="1220" dy="34">raw usernames</tspan>
+  </text>
+
+  <rect x="90" y="676" width="1290" height="72" fill="#111c2f" stroke="#334155" class="panel"/>
+  <text class="t body" x="735" y="722" text-anchor="middle">If OpenAI is disabled or unavailable, Modlytics still produces transparent local recommendations.</text>
+  <text class="t small" x="90" y="818">Privacy boundary used by README, Devpost, and demo walkthrough.</text>
+</svg>
